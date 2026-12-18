@@ -1,6 +1,6 @@
 # Tazzdel-Biwaire La Ferme Card
 
-La ferme **animée** de tazzdel. En carte Home Assistant, avec tes données en direct.
+La ferme **animé**e de tazzdel. En carte Home Assistant, avec tes données en direct.
 
 ![La Ferme](images/ferme.jpg)
 
